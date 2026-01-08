@@ -1,0 +1,27 @@
+{
+    "name": "fe-explorer",
+    "version": "1.0.13",
+    "description": "",
+    "main": "dist/index.js",
+    "keywords": [],
+    "files": [
+        "dist",
+        ".bin"
+    ],
+    "scripts": {
+        "prepublish": "tsc"
+    },
+    "author": "cevek",
+    "license": "ISC",
+    "bin": {
+        "fe-explorer": "./.bin/index.js"
+    },
+    "dependencies": {
+        "open": "8.4.2",
+        "typescript": "^5.9.3"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "gh-pages": "^6.3.0"
+    }
+}
